@@ -6,9 +6,10 @@ while True:
     print("1. Add Item")
     print("2. View Cart")
     print("3. Remove Item")
-    print("4. Generate Bill")
-    print("5. Search Item")
-    print("6. Exit")
+    print("4. Update Quantity")
+    print("5. Generate Bill")
+    print("6. Search Item")
+    print("7. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -60,6 +61,31 @@ while True:
 
     elif choice == "4":
         if len(cart) == 0:
+            print("Cart is empty!")
+        else:
+            item_name = input("Enter item name to update quantity: ")
+            found = False
+
+            for item in cart:
+                if item["name"].lower() == item_name.lower():
+                    print("Current Quantity:", item["quantity"])
+
+                    new_quantity = int(input("Enter new quantity: "))
+
+                    if new_quantity > 0:
+                        item["quantity"] = new_quantity
+                        print("Quantity updated successfully!")
+                    else:
+                        print("Quantity must be greater than zero!")
+
+                    found = True
+                    break
+
+            if not found:
+                print("Item not found!")
+
+    elif choice == "5":
+        if len(cart) == 0:
             print("Cart is empty! Cannot generate bill.")
         else:
             print("\n======= FINAL BILL =======")
@@ -78,7 +104,8 @@ while True:
 
             print("Total Items:", len(cart))
             print("Final Bill: Rs.", round(total_bill, 2))
-    elif choice == "5":
+
+    elif choice == "6":
         if len(cart) == 0:
             print("Cart is empty!")
         else:
@@ -98,7 +125,7 @@ while True:
             if not found:
                 print("Item not found in cart!")
 
-    elif choice == "6":
+    elif choice == "7":
         print("Thank you for shopping!")
         break
 
