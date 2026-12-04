@@ -1,44 +1,57 @@
-# 🛒 Shopping Cart System
+# 🛒 Shopping Cart System 
 
 ## 📌 About the Project
-The Shopping Cart System is a beginner-friendly Python project that allows users to add items, manage their cart, search for products, remove items, and generate a final bill.
+The Shopping Cart System is a beginner-friendly Python project that allows users to manage their shopping items, update quantities, search for products, and generate a final bill.
 
-It uses Python lists, dictionaries, loops, and conditional statements to manage shopping cart operations.
+This project uses Python lists, dictionaries, loops, conditional statements, and user input.
 
 ## ✨ Features
-- Add items with name, quantity, and price.
-- View all items in the cart.
-- Search for an item by name.
-- Remove items from the cart.
-- Calculate individual item totals.
-- Generate a final bill.
-- Display the total number of items.
-- Case-insensitive item searching.
-- Simple menu-driven interface.
+
+1. **Add Item** – Add items with their name, quantity, and price.
+2. **View Cart** – Display all items and their total prices.
+3. **Remove Item** – Remove an item from the shopping cart.
+4. **Update Quantity** – Change the quantity of an existing item.
+5. **Generate Bill** – Calculate and display the final shopping bill.
+6. **Search Item** – Search for a particular item in the cart.
+7. **Exit** – Exit the shopping cart system.
 
 ## 🛠️ Technologies Used
 - Python 3
-
-## ▶️ How It Works
-1. Run the Python program.
-2. Select an option from the menu.
-3. Add items with their quantity and price.
-4. View, search, or remove items.
-5. Generate the final bill.
-6. Exit the program.
-
-## 📚 Concepts Used
 - Lists
 - Dictionaries
-- While loops
-- For loops
-- If-elif-else statements
-- User input
-- String methods
-- Basic arithmetic operations
+- While Loop
+- For Loop
+- If-Else Statements
+- User Input
 
-## 🎯 Learning Outcome
-This project helped me improve my understanding of Python data structures, loops, conditional statements, and building interactive menu-driven applications.
+## ▶️ How to Run
 
----
-**Author:** Riddhi Deshmukh
+1. Download or clone this repository.
+2. Open the project folder in VS Code or any Python editor.
+3. Run the Python file.
+
+```bash
+python shopping_cart.py
+```
+
+4. Choose an option from the menu and follow the instructions.
+
+## 📚 Concepts Learned
+- Creating and managing lists and dictionaries.
+- Adding and removing items from a list.
+- Updating dictionary values.
+- Searching items using loops.
+- Performing calculations using user input.
+- Using conditional statements to manage menu options.
+
+## 🚀 Future Improvements
+- Apply discounts.
+- Add GST calculation.
+- Add payment options.
+- Save bills in a text file.
+- Add stock management.
+
+## 👩‍💻 Author
+Created as a Python beginner project to practice programming concepts and improve problem-solving skills.
+
+**Thank you for visiting my project!** ⭐
