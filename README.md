@@ -56,6 +56,4 @@ python shopping_cart.py
 - Prevent duplicate product entries.
 
 ## 👩‍💻 Author
-Created as a Python beginner project to practise programming concepts and develop practical coding skills.
-
-**Thank you for visiting my project!** ⭐
+**Riddhi Deshmukh**
