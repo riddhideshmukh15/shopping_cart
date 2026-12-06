@@ -7,9 +7,10 @@ while True:
     print("2. View Cart")
     print("3. Remove Item")
     print("4. Update Quantity")
-    print("5. Generate Bill")
-    print("6. Search Item")
-    print("7. Exit")
+    print("5. Search Item")
+    print("6. Clear Cart")
+    print("7. Generate Bill")
+    print("8. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -86,27 +87,6 @@ while True:
 
     elif choice == "5":
         if len(cart) == 0:
-            print("Cart is empty! Cannot generate bill.")
-        else:
-            print("\n======= FINAL BILL =======")
-            total_bill = 0
-
-            for item in cart:
-                item_total = item["quantity"] * item["price"]
-                total_bill += item_total
-
-                print(
-                    item["name"],
-                    "x", item["quantity"],
-                    "Rs.", item["price"],
-                    "=", "Rs.", round(item_total, 2)
-                )
-
-            print("Total Items:", len(cart))
-            print("Final Bill: Rs.", round(total_bill, 2))
-
-    elif choice == "6":
-        if len(cart) == 0:
             print("Cart is empty!")
         else:
             search_name = input("Enter item name to search: ")
@@ -125,9 +105,41 @@ while True:
             if not found:
                 print("Item not found in cart!")
 
-    elif choice == "7":
-        print("Thank you for shopping!")
-        break
+    elif choice == "6":
+        if len(cart) == 0:
+            print("Cart is already empty!")
+        else:
+            confirm = input("Are you sure you want to clear the cart? (yes/no): ")
 
-    else:
-        print("Invalid choice! Try again.")
+            if confirm.lower() == "yes":
+                cart.clear()
+                print("All items removed from cart!")
+            elif confirm.lower() == "no":
+                print("Clear cart cancelled!")
+            else:
+                print("Invalid choice!")
+
+    elif choice =="7":
+        
+        if len(cart) == 0:
+            print("Cart is empty! Cannot generate bill.")
+        else:
+            print("\n======= FINAL BILL =======")
+            total_bill = 0
+
+            for item in cart:
+                item_total = item["quantity"] * item["price"]
+                total_bill += item_total
+
+                print(
+                    item["name"],
+                    "x", item["quantity"],
+                    "Rs.", item["price"],
+                    "=", "Rs.", round(item_total, 2)
+                )
+
+            print("----------------------------")
+            print("Total Items:", len(cart))
+            print("Final Bill: Rs.", round(total_bill, 2))
+    elif choice=="8":
+        print("Thank you for your our system!")
